@@ -1,0 +1,4 @@
+/tests/call_once
+/tests/mtx_timedlock
+/tests/*.o
+/tests/*.dSYM
