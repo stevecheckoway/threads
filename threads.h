@@ -37,8 +37,8 @@ typedef pthread_cond_t cnd_t;
 
 typedef struct
 {
-    void *timed;
     pthread_mutex_t mutex;
+    void *timed;
 } mtx_t;
 
 typedef pthread_once_t once_flag;
